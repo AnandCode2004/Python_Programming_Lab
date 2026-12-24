@@ -1,3 +1,6 @@
+program1
+
+
 def Display():
     print("Jay Ganesh")
 
@@ -7,4 +10,79 @@ def main():
 
 
 if __name__ == "__main__":
+    main() a
+  
+
+
+program2
+
+def ChkGreater(No1, No2):
+    if No1 > No2:
+        print(No1, "is greater")
+    elif No2 > No1:
+        print(No2, "is greater")
+    else:
+        print("Both numbers are equal")
+
+
+def main():
+    A = int(input("Enter first number: "))
+    B = int(input("Enter second number: "))
+
+    ChkGreater(A, B)
+
+
+if __name__ == "__main__":
     main()
+
+
+program3
+def Square(No):
+    Ans = No * No
+    print("Square is:", Ans)
+
+
+def main():
+    Value = int(input("Enter a number: "))
+
+    Square(Value)
+
+
+if __name__ == "__main__":
+    main()
+
+
+program4 
+def Cube(No):
+    Ans = No * No * No
+    print("Cube is:", Ans)
+
+
+def main():
+    Value = int(input("Enter a number: "))
+
+    Cube(Value)
+
+
+if __name__ == "__main__":
+    main()
+
+
+program5
+def ChkDivisible(No):
+    if No % 3 == 0 and No % 5 == 0:
+        print("Divisible by 3 and 5")
+    else:
+        print("Not divisible by 3 and 5")
+
+
+def main():
+    Value = int(input("Enter a number: "))
+
+    ChkDivisible(Value)
+
+
+if __name__ == "__main__":
+    main()
+
+
