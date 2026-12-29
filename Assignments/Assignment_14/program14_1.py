@@ -1,0 +1,1 @@
+# write a lamba function which accpets one number and returns squar 
