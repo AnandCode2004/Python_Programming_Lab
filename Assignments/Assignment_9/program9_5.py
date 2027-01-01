@@ -1,11 +1,19 @@
-def main():
-    print("Enter a number:")
-    No = int(input())
+def Divisible(No):
+    if((No % 3 == 0) and (No % 5 == 0)):
+        return True
+    else:
+        return False
 
-    if No % 3 == 0 and No % 5 == 0:
+
+def main():
+    Value = int(input("Enter number : "))
+
+    Result = Divisible(Value)
+
+    if(Result == True):
         print("Divisible by 3 and 5")
     else:
-        print("Not divisible by 3 and 5")
+        print("Not Divisible by 3 and 5")
 
-
-main()
+if __name__ == "__main__":
+    main()

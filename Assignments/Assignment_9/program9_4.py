@@ -1,11 +1,13 @@
+def Cube(no):
+    return(no*no*no)
+
 def main():
-    print("Enter a number:")
-    No = int(input())
+    Value = int(input("Enter number : "))
 
-    Cube = No * No * No
+    Result = Cube(Value)
 
-    print("Cube is:", Cube)
-
+    print(Result)
 
 
-main()
+if __name__ == "__main__":
+    main()

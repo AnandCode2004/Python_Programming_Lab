@@ -1,10 +1,13 @@
+def Square(no):
+    return(no*no)
+
 def main():
-    print("Enter a number:")
-    No = int(input())
+    Value = int(input("Enter number : "))
 
-    Square = No * No
+    Result = Square(Value)
 
-    print("Square is:", Square)
+    print(Result)
 
 
-main()
+if __name__ == "__main__":
+    main()

@@ -1,20 +1,16 @@
-def ChkGreater(No1, No2):
-    if No1 > No2:
-        print(No1, "is greater")
-    elif No2 > No1:
-        print(No2, "is greater")
+def ChkGreater(No1 , No2):
+    if(No1 > No2):
+        return No1
     else:
-        print("Both numbers are equal")
-
+        return No2
 
 def main():
-    print("Enter first number:")
-    A = int(input())
+    Value1 = int(input("Enter first number : "))
+    Value2 = int(input("Enter second number : "))
 
-    print("Enter second number:")
-    B = int(input())
+    Answer = ChkGreater(Value1,Value2)
 
-    ChkGreater(A, B)
+    print(f"{Answer} is greater")
 
-
-main()
+if __name__ == "__main__":
+    main()
