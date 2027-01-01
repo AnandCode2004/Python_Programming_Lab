@@ -1,10 +1,13 @@
+def print_Odd(No):
+
+    for i in range(1,No+1):
+        if (i % 2 != 0):
+            print(i)
+
 def main():
-    print("Enter a number:")
-    No = int(input())
+    Value = int(input("Enter number : "))
 
-    for i in range(1, No + 1):
-        if i % 2 != 0:
-            print(i, end=" ")
+    print_Odd(Value)
 
-
-main()
+if __name__ == "__main__":
+    main()

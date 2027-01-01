@@ -1,13 +1,20 @@
+#Task: Write a Python program that accepts one number and calculates its factorial.
+
+
+def Factorail(No):
+
+    iFact = 1
+
+    for i in range(1,No+1):
+        iFact = iFact * i
+
+    return iFact
+
 def main():
-    print("Enter a number:")
-    No = int(input())
+    Value = int(input("Enter the number : "))
 
-    Fact = 1
+    Result = Factorail(Value)
+    print(Result)
 
-    for i in range(1, No + 1):
-        Fact = Fact * i
-
-    print("Factorial is:", Fact)
-
-
-main()
+if __name__ == "__main__":
+    main()

@@ -1,13 +1,17 @@
+# Write a program which accpets one number and prints multiplication table of that number.
+
+def Table(No):
+
+    
+    for i in range(1,11):
+        Result = No * i
+        print(f"{No} * {i} = " , Result)
+
+
 def main():
-    print("Enter a number:")
-    No = int(input())
+    Value = int(input("Enter number : "))
 
-    Sum = 0
+    Table(Value)
 
-    for i in range(1, No + 1):
-        Sum = Sum + i
-
-    print("Sum is:", Sum)
-
-
-main()
+if __name__ == "__main__":
+    main()
